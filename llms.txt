@@ -1,0 +1,49 @@
+# Emberkeys
+
+> Piano learning app for Windows 10 and 11. Free to start; $39.99 a year or $79.99 once for everything.
+
+Practice mode suggests chords in seven moods for any note played. Lessons mode has 48 lessons graded 1 to 10. Play mode shows falling notes for MIDI files, waits for the right key, and runs from 25% to 150% speed. It needs a MIDI keyboard or the computer keyboard, and does not listen through a microphone. There is no Mac, iOS or Android version.
+
+## Pages
+
+- [Pricing](https://emberkeys.studio/pricing/)
+- [Download](https://emberkeys.studio/download/)
+- [Support](https://emberkeys.studio/support/)
+- [Piano chords by mood](https://emberkeys.studio/piano-chords-by-mood/): 22 chord types in 12 keys, sorted by feeling. Press one to hear it.
+- [How to connect a MIDI keyboard to a Windows PC](https://emberkeys.studio/guides/connect-midi-keyboard-to-pc/): Which cable to buy, how to test it, and what to try when nothing happens.
+- [Can an app teach you piano?](https://emberkeys.studio/guides/can-an-app-teach-you-piano/): What it can check, what it can't, and when to see a teacher.
+- [Emberkeys or Synthesia?](https://emberkeys.studio/compare/synthesia-alternative/): A fair comparison, including when to choose the other one.
+
+## Questions
+
+### Do I need a MIDI keyboard?
+
+No, but it is much better with one. You can start on your computer keyboard and learn notes, chords and simple songs. For scales, both hands and real technique you want a piano-style keyboard with a USB or MIDI connection.
+
+### Will it work with my acoustic piano?
+
+Only if it has a MIDI output, as silent and hybrid pianos do. Emberkeys reads MIDI and does not listen through a microphone.
+
+### Can a complete beginner start here?
+
+Yes. The first lesson is finding C. You do not need to read music, and no lesson assumes something you have not been shown.
+
+### Which computers does it run on?
+
+Windows 10 and 11. There is no Mac, phone or tablet version yet.
+
+### What songs can I play?
+
+12 come with the app, from Hot Cross Buns to Für Elise and Bach's Prelude in C. You can search the Mutopia Project for free scores that are public domain or Creative Commons, and import any MIDI file you have the right to use. Chart hits are not included.
+
+### Does it need the internet?
+
+Only to search for scores. Your progress, settings and songs stay on your computer.
+
+### What happens if I stop paying for Yearly?
+
+You keep the free version, along with your progress and your songs.
+
+### How do refunds work?
+
+Write to support@emberkeys.studio within 14 days, or use the link in your Paddle receipt. You do not have to give a reason.

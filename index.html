@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberkeys: Learn Piano on Windows by Playing, Not Watching</title>
+<meta name="description" content="Piano learning app for Windows. See the chords around any note you play, take 48 graded lessons, and practice songs that wait for you. Free to start.">
+<link rel="canonical" href="https://emberkeys.studio/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Emberkeys">
+<meta property="og:title" content="Emberkeys: Learn Piano on Windows by Playing, Not Watching"><meta property="og:description" content="Piano learning app for Windows. See the chords around any note you play, take 48 graded lessons, and practice songs that wait for you. Free to start.">
+<meta property="og:url" content="https://emberkeys.studio/"><meta property="og:image" content="https://emberkeys.studio/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#273043">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/abril.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://emberkeys.studio/#org","name":"Emberkeys","url":"https://emberkeys.studio/","logo":"https://emberkeys.studio/logo.svg","email":"support@emberkeys.studio"},{"@type":"SoftwareApplication","@id":"https://emberkeys.studio/#app","name":"Emberkeys","url":"https://emberkeys.studio/","image":"https://emberkeys.studio/og.png","applicationCategory":"EducationalApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"0.1.0","description":"Piano learning app for Windows with 48 graded lessons, chord suggestions by mood, and falling-note practice for MIDI files.","featureList":["Chord suggestions in seven moods for any note you play","48 lessons graded 1 to 10","Falling-note practice that waits for the right key","MIDI file import","Speed control from 25% to 150%","Hands-separate practice and section loops","XP, ranks and streaks"],"publisher":{"@id":"https://emberkeys.studio/#org"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","url":"https://emberkeys.studio/download/"},{"@type":"Offer","name":"Yearly","price":"39.99","priceCurrency":"USD","url":"https://emberkeys.studio/checkout/?plan=yearly","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Lifetime","price":"79.99","priceCurrency":"USD","url":"https://emberkeys.studio/checkout/?plan=lifetime","availability":"https://schema.org/PreOrder"}]},{"@type":"WebSite","name":"Emberkeys","url":"https://emberkeys.studio/","publisher":{"@id":"https://emberkeys.studio/#org"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/"><img src="/logo.svg" width="34" height="34" alt="">Emberkeys</a>
+  <nav aria-label="Main"><a href="/#how">How it works</a><a href="/#path">Lessons</a><a href="/pricing/">Pricing</a><a href="/guides/">Guides</a></nav>
+  <a class="btn" href="/download/?go" data-cta="download">Download free for Windows</a>
+</header>
+<main id="main" class="home">
+<nav class="rail" aria-label="On this page"><a href="#play"><span>Play a note</span></a><a href="#watch"><span>Why not video</span></a><a href="#song"><span>Your first song</span></a><a href="#how"><span>How it works</span></a><a href="#path"><span>Lessons</span></a><a href="#ranks"><span>Ranks</span></a><a href="#fit"><span>Is it for you</span></a><a href="#pricing"><span>Pricing</span></a><a href="#questions"><span>Questions</span></a></nav>
+
+<section class="hero ink" id="play">
+  <div class="hero-copy">
+    <h1>Learn piano by playing it.</h1>
+    <p class="lede">Emberkeys is a Windows app that listens to every key you press, shows you the chords hiding around it, and teaches you what to play next.</p>
+    <div class="ctas"><a class="btn big" href="/download/?go" data-cta="download">Download free for Windows</a><a class="btn big ghost" href="#song">Play a song right here</a></div>
+    <p class="fine">Free to start, no card needed. Use a MIDI keyboard or your computer keyboard.</p>
+  </div>
+  <div class="stage" data-board="hero">
+    <div class="readout" aria-live="polite"><strong data-note>Try it.</strong><div data-moods class="moods"><p>Press any key below. This is the real chord engine from the app.</p></div></div>
+    <canvas class="sparks" aria-hidden="true"></canvas>
+    <div class="keys" role="group" tabindex="0" aria-label="Playable piano, two octaves from middle C. With this focused, use the computer keys A to K." style="--count:15"><button type="button" tabindex="-1" class="k w" data-m="60" style="--n:0" aria-label="C"><span>C</span><kbd>A</kbd></button><button type="button" tabindex="-1" class="k b" data-m="61" style="--n:1" aria-label="D♭"><kbd>W</kbd></button><button type="button" tabindex="-1" class="k w" data-m="62" style="--n:1" aria-label="D"><span>D</span><kbd>S</kbd></button><button type="button" tabindex="-1" class="k b" data-m="63" style="--n:2" aria-label="E♭"><kbd>E</kbd></button><button type="button" tabindex="-1" class="k w" data-m="64" style="--n:2" aria-label="E"><span>E</span><kbd>D</kbd></button><button type="button" tabindex="-1" class="k w" data-m="65" style="--n:3" aria-label="F"><span>F</span><kbd>F</kbd></button><button type="button" tabindex="-1" class="k b" data-m="66" style="--n:4" aria-label="F♯"><kbd>T</kbd></button><button type="button" tabindex="-1" class="k w" data-m="67" style="--n:4" aria-label="G"><span>G</span><kbd>G</kbd></button><button type="button" tabindex="-1" class="k b" data-m="68" style="--n:5" aria-label="A♭"><kbd>Y</kbd></button><button type="button" tabindex="-1" class="k w" data-m="69" style="--n:5" aria-label="A"><span>A</span><kbd>H</kbd></button><button type="button" tabindex="-1" class="k b" data-m="70" style="--n:6" aria-label="B♭"><kbd>U</kbd></button><button type="button" tabindex="-1" class="k w" data-m="71" style="--n:6" aria-label="B"><span>B</span><kbd>J</kbd></button><button type="button" tabindex="-1" class="k w" data-m="72" style="--n:7" aria-label="C"><span>C</span><kbd>K</kbd></button><button type="button" tabindex="-1" class="k b far" data-m="73" style="--n:8" aria-label="D♭"><kbd>O</kbd></button><button type="button" tabindex="-1" class="k w far" data-m="74" style="--n:8" aria-label="D"><span>D</span><kbd>L</kbd></button><button type="button" tabindex="-1" class="k b far" data-m="75" style="--n:9" aria-label="E♭"><kbd>P</kbd></button><button type="button" tabindex="-1" class="k w far" data-m="76" style="--n:9" aria-label="E"><span>E</span></button><button type="button" tabindex="-1" class="k w far" data-m="77" style="--n:10" aria-label="F"><span>F</span></button><button type="button" tabindex="-1" class="k b far" data-m="78" style="--n:11" aria-label="F♯"></button><button type="button" tabindex="-1" class="k w far" data-m="79" style="--n:11" aria-label="G"><span>G</span></button><button type="button" tabindex="-1" class="k b far" data-m="80" style="--n:12" aria-label="A♭"></button><button type="button" tabindex="-1" class="k w far" data-m="81" style="--n:12" aria-label="A"><span>A</span></button><button type="button" tabindex="-1" class="k b far" data-m="82" style="--n:13" aria-label="B♭"></button><button type="button" tabindex="-1" class="k w far" data-m="83" style="--n:13" aria-label="B"><span>B</span></button><button type="button" tabindex="-1" class="k w far" data-m="84" style="--n:14" aria-label="C"><span>C</span></button></div>
+  </div>
+</section>
+
+<section class="mint watch" id="watch">
+  <h2>Finally, something better than YouTube tutorials.</h2>
+  <div class="versus">
+    <div><h3>A video</h3><ul><li>Keeps going when you miss a note</li><li>Shows someone else's hands, at their speed</li><li>Can't tell you which note went wrong, or why</li><li>Leaves you to guess what to learn next</li></ul></div>
+    <div class="ours"><h3>Emberkeys</h3><ul><li>Stops and waits until you find the note</li><li>Runs from 25% to 150% speed, with either hand muted</li><li>Shows fingering, and explains the chord you just played</li><li>Recommends the next lesson from what you have cleared</li></ul></div>
+  </div>
+  <p class="turn">A video can't hear you. This page can. Scroll down and play something.</p>
+</section>
+
+<section class="ink song" id="song">
+  <div class="song-head"><h2>Your first song. Right now.</h2>
+  <p>This is Beethoven's Ode to Joy. The notes wait for you, exactly as they do in the app. Click the keys, tap them, or type <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd>.</p></div>
+  <div class="lane" data-board="song">
+    <canvas class="fall" aria-hidden="true"></canvas>
+    <canvas class="sparks" aria-hidden="true"></canvas>
+    <div class="keys" role="group" tabindex="0" aria-label="Playable piano, one octave from middle C. With this focused, use the computer keys A to K." style="--count:8"><button type="button" tabindex="-1" class="k w" data-m="60" style="--n:0" aria-label="C"><span>C</span><kbd>A</kbd></button><button type="button" tabindex="-1" class="k b" data-m="61" style="--n:1" aria-label="D♭"><kbd>W</kbd></button><button type="button" tabindex="-1" class="k w" data-m="62" style="--n:1" aria-label="D"><span>D</span><kbd>S</kbd></button><button type="button" tabindex="-1" class="k b" data-m="63" style="--n:2" aria-label="E♭"><kbd>E</kbd></button><button type="button" tabindex="-1" class="k w" data-m="64" style="--n:2" aria-label="E"><span>E</span><kbd>D</kbd></button><button type="button" tabindex="-1" class="k w" data-m="65" style="--n:3" aria-label="F"><span>F</span><kbd>F</kbd></button><button type="button" tabindex="-1" class="k b" data-m="66" style="--n:4" aria-label="F♯"><kbd>T</kbd></button><button type="button" tabindex="-1" class="k w" data-m="67" style="--n:4" aria-label="G"><span>G</span><kbd>G</kbd></button><button type="button" tabindex="-1" class="k b" data-m="68" style="--n:5" aria-label="A♭"><kbd>Y</kbd></button><button type="button" tabindex="-1" class="k w" data-m="69" style="--n:5" aria-label="A"><span>A</span><kbd>H</kbd></button><button type="button" tabindex="-1" class="k b" data-m="70" style="--n:6" aria-label="B♭"><kbd>U</kbd></button><button type="button" tabindex="-1" class="k w" data-m="71" style="--n:6" aria-label="B"><span>B</span><kbd>J</kbd></button><button type="button" tabindex="-1" class="k w" data-m="72" style="--n:7" aria-label="C"><span>C</span><kbd>K</kbd></button></div>
+    <div class="done" data-done hidden>
+      <h3>You just played Ode to Joy.</h3>
+      <p data-score></p>
+      <p>In the app you would have earned XP, and the left hand joins in next. Eleven more songs and 10 lessons are waiting, free.</p>
+      <div class="ctas"><a class="btn big" href="/download/?go" data-cta="download">Download free for Windows</a><button class="btn big ghost" data-again>Play it again</button></div>
+    </div>
+  </div>
+  <p class="song-status" data-status aria-live="polite">Find E, the lit key.</p>
+  <button class="link" data-midi hidden>Have a MIDI keyboard plugged in? Use it here</button>
+</section>
+
+<section class="mint how" id="how">
+  <h2>Built to be one of the best experiences for learning piano.</h2>
+  <p class="lede">Three ways to sit down at the keys, for the three moods you will be in.</p>
+  <div class="modes">
+    <article class="mode"><div><h3>Practice</h3><p class="mode-line">Play any note. See where it can go.</p><p>Hold an A and Emberkeys shows the chords it belongs to, sorted into seven moods from bright to mysterious. Pick one and the keys light up with fingering for your right hand and ideas for your left. It works out what key you are in and suggests what to play next.</p></div><img src="/img/practice.webp" width="1440" height="900" loading="lazy" alt="Practice mode with the note A held and chords listed under seven moods"></article><article class="mode"><div><h3>Lessons</h3><p class="mode-line">Always know what to work on.</p><p>Every lesson has a difficulty from 1 to 10 and has to be played to be passed. Chords, scales, arpeggios, inversions, blues, jazz and ear training. One lesson is always recommended, and you can jump ahead whenever you like.</p></div><img src="/img/lessons.webp" width="1440" height="900" loading="lazy" alt="The lessons screen with difficulty ratings and a recommended lesson"></article><article class="mode"><div><h3>Play</h3><p class="mode-line">Real songs, at your speed.</p><p>Notes fall toward the keys and wait until you find them. Slow a piece to a quarter speed, take one hand at a time, or loop the four bars that keep beating you. It comes with 12 songs, and you can import your own MIDI files or search free public-domain scores.</p></div><img src="/img/play.webp" width="1440" height="900" loading="lazy" alt="Falling notes above the keyboard in Für Elise"></article>
+  </div>
+</section>
+
+<section class="ink path" id="path">
+  <div class="path-head"><h2>From finding C to reharmonizing jazz.</h2>
+  <p>48 lessons in nine chapters. The first two chapters are free, so you can play the four-chord song before you decide on anything.</p></div>
+  <ol><li><details><summary><span class="ch-title">First touch</span><span class="ch-blurb">Find your way around and get ten fingers talking.</span><span class="tag">Free</span><span class="meter" role="img" aria-label="Difficulty 1 to 2 of 10"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></summary><ul><li>Finding C <span>The landmark every pianist navigates by.</span></li><li>Right hand, five fingers <span>One finger per key, thumb on middle C.</span></li><li>Left hand, five fingers <span>A mirror image: little finger at the bottom.</span></li><li>Keeping a steady beat <span>Your first time playing with the metronome.</span></li><li>Sharps and flats <span>What the black keys are called, and why they have two names.</span></li></ul></details></li><li><details><summary><span class="ch-title">First chords</span><span class="ch-blurb">Three notes at once, and suddenly it is music.</span><span class="tag">Free</span><span class="meter" role="img" aria-label="Difficulty 1 to 3 of 10"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></summary><ul><li>Your first chord: C major <span>Play a key, skip a key, play a key.</span></li><li>Happy and sad <span>Move one finger one half step and change the whole mood.</span></li><li>The three-chord toolkit <span>C, F and G: enough for thousands of songs.</span></li><li>The minor neighbors <span>A minor, D minor and E minor.</span></li><li>The four-chord song <span>I, V, vi, IV: the engine of modern pop.</span></li></ul></details></li><li><details><summary><span class="ch-title">Scales</span><span class="ch-blurb">The alphabet behind every melody, and the best finger workout there is.</span><span class="meter" role="img" aria-label="Difficulty 2 to 6 of 10"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></summary><ul><li>C major, right hand <span>Eight notes, five fingers, one secret: the thumb.</span></li><li>C major, left hand <span>This time the third finger does the crossing.</span></li><li>G major <span>Your first scale with a sharp.</span></li><li>F major <span>One flat, and a new right-hand fingering.</span></li><li>A minor, three ways <span>Natural, harmonic, and why the 7th gets raised.</span></li><li>Hands together, mirror style <span>Both hands use the same fingers at the same time.</span></li><li>The no-wrong-notes scale <span>Five notes you can improvise with today.</span></li><li>C major, hands together <span>Same direction, different fingers. The classic hurdle.</span></li><li>Two octaves and beyond <span>Link octaves so the join disappears.</span></li></ul></details></li><li><details><summary><span class="ch-title">Broken chords and arpeggios</span><span class="ch-blurb">Take chords apart and make them ripple.</span><span class="meter" role="img" aria-label="Difficulty 2 to 6 of 10"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></summary><ul><li>Broken triads <span>The same chord, one note at a time.</span></li><li>Alberti bass <span>Mozart's favorite left-hand pattern.</span></li><li>Your first arpeggio <span>C major across a whole octave.</span></li><li>Minor arpeggios <span>A minor, D minor and E minor.</span></li><li>The ballad left hand <span>Root, fifth, octave: instant emotion.</span></li><li>Two-octave arpeggios <span>The big sweep, with a thumb-under at speed.</span></li></ul></details></li><li><details><summary><span class="ch-title">Inversions and smooth moves</span><span class="ch-blurb">Stop jumping. Start gliding.</span><span class="meter" role="img" aria-label="Difficulty 4 to 5 of 10"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></summary><ul><li>Three shapes of C <span>Same notes, different bottom.</span></li><li>Voice leading <span>Change chords without moving your hand.</span></li><li>How music says goodbye <span>Four endings and how each one feels.</span></li></ul></details></li><li><details><summary><span class="ch-title">Color chords</span><span class="ch-blurb">Dreamy, bluesy, tense: add a note, change the feeling.</span><span class="meter" role="img" aria-label="Difficulty 3 to 5 of 10"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></summary><ul><li>Suspended chords <span>Take out the 3rd and let it hang.</span></li><li>Three flavors of 7th <span>Dreamy, bluesy and soulful.</span></li><li>Diminished and augmented <span>The suspense and the dream sequence.</span></li><li>The shimmer: add9 <span>One extra note for an expensive sound.</span></li></ul></details></li><li><details><summary><span class="ch-title">Progressions that tell stories</span><span class="ch-blurb">Borrow, descend, and break a few hearts.</span><span class="meter" role="img" aria-label="Difficulty 4 to 7 of 10"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></summary><ul><li>The Canon progression <span>Eight chords that have worked for over 300 years.</span></li><li>The epic minor loop <span>i VI III VII: trailers, anthems and dance drops.</span></li><li>The Andalusian cadence <span>Am G F E: flamenco, surf rock and drama.</span></li><li>The borrowed minor four <span>One lowered note. Instant heartbreak.</span></li><li>Secondary dominants <span>Give any chord its own V.</span></li></ul></details></li><li><details><summary><span class="ch-title">Blues and jazz</span><span class="ch-blurb">Swing the harmony and loosen your collar.</span><span class="meter" role="img" aria-label="Difficulty 5 to 8 of 10"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></summary><ul><li>The blues scale <span>Pentatonic plus the note between the notes.</span></li><li>Twelve-bar blues <span>The form that gave us rock and roll.</span></li><li>ii V I <span>The most important sentence in jazz.</span></li><li>Shells and color <span>Left hand holds the frame, right hand paints.</span></li><li>Minor ii V i <span>Half-diminished, altered, and very late at night.</span></li></ul></details></li><li><details><summary><span class="ch-title">Virtuoso workshop</span><span class="ch-blurb">Speed, independence and every key on the piano.</span><span class="meter" role="img" aria-label="Difficulty 7 to 10 of 10"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></summary><ul><li>Three against two <span>The polyrhythm that unlocks Chopin.</span></li><li>F sharp major <span>Five black keys, and it fits the hand perfectly.</span></li><li>Diminished lightning <span>Symmetrical arpeggios for maximum drama.</span></li><li>ii V I through the keys <span>Down in whole steps: C, B flat, A flat, G flat.</span></li><li>Tritone substitution <span>Swap the V for a stranger who knows the same people.</span></li><li>The workout <span>Two octaves, hands together, no mercy.</span></li></ul></details></li></ol>
+</section>
+
+<section class="mint ranks" id="ranks">
+  <h2>Everyone starts as a Key Poker.</h2>
+  <p class="lede">Every lesson, song and daily goal earns XP, and harder ones earn more. Ten ranks run from one finger to the Eternal Flame.</p>
+  <ol class="ladder"><li style="--i:0"><b>Key Poker</b><span>Level 1</span><p>Everyone starts with one finger.</p></li><li style="--i:1"><b>Chopsticks Champ</b><span>Level 4</span><p>Two fingers. Unlimited confidence.</p></li><li style="--i:2"><b>Chord Apprentice</b><span>Level 8</span><p>You press three keys and it means something.</p></li><li style="--i:3"><b>Parlor Player</b><span>Level 13</span><p>People have stopped leaving the room.</p></li><li style="--i:4"><b>Barroom Regular</b><span>Level 19</span><p>The tip jar is no longer empty.</p></li><li style="--i:5"><b>Accompanist</b><span>Level 26</span><p>Singers ask for you by name.</p></li><li style="--i:6"><b>Soloist</b><span>Level 34</span><p>The lights go down. It is just you.</p></li><li style="--i:7"><b>Virtuoso</b><span>Level 43</span><p>Your left hand has fans of its own.</p></li><li style="--i:8"><b>Maestro</b><span>Level 53</span><p>You hear the whole thing before you play it.</p></li><li style="--i:9"><b>Eternal Flame</b><span>Level 65</span><p>There is no higher honor. The keys never go cold.</p></li></ol>
+</section>
+
+<section class="ink fit" id="fit">
+  <h2>Is it for you?</h2>
+  <div class="fit-cols">
+    <div><h3>You will like it if</h3><ul><li>You have a Windows 10 or 11 PC and a MIDI keyboard, or want to try with the keys you have</li><li>You have started and stopped with videos before</li><li>You want to understand chords, not only copy songs</li><li>You like seeing a streak grow</li></ul></div>
+    <div><h3>Look elsewhere if</h3><ul><li>Your piano is acoustic with no MIDI. Emberkeys can't listen through a microphone</li><li>You need a Mac, phone or tablet app today</li><li>You are preparing for a graded exam. A teacher will correct posture and touch in ways no app can</li><li>You want a catalog of chart hits included</li></ul></div>
+  </div>
+</section>
+
+<section class="mint pricing" id="pricing">
+  <h2>We want this to be some of the best piano software out there. Try it free and judge for yourself.</h2>
+  
+<div class="plans">
+  <article class="plan"><h3>Free</h3><p class="price">$0</p><p>Enough to find out if you will stick with it.</p>
+    <ul><li>All of Practice mode</li><li>The first 10 lessons</li><li>12 starter songs</li></ul><a class="btn ghost" href="/download/?go" data-cta="download">Download free for Windows</a></article>
+  <article class="plan best"><h3>Lifetime</h3><p class="price">$79.99 <small>once</small></p><p>The same as two years of Yearly, then nothing ever again.</p>
+    <ul><li>All 48 lessons and Chord Gauntlet</li><li>Your own MIDI files and free score search</li><li>Every Windows update to come</li></ul><a class="btn" href="/checkout/?plan=lifetime" data-plan="lifetime">Get Lifetime</a></article>
+  <article class="plan"><h3>Yearly</h3><p class="price">$39.99 <small>a year</small></p><p>About $3.33 a month, billed once a year.</p>
+    <ul><li>Everything in Lifetime</li><li>Renews each year until you cancel</li><li>Cancel from your receipt, any time</li></ul><a class="btn ghost" href="/checkout/?plan=yearly" data-plan="yearly">Get Yearly</a></article>
+</div>
+<p class="guarantee"><b>14 days to change your mind.</b> Ask for a refund within 14 days of buying and you get all of it back, whatever the reason. Prices are in US dollars; tax is worked out at checkout.</p>
+</section>
+
+<section class="mint questions" id="questions">
+  <h2>Questions people ask first</h2>
+  <div class="faq"><details><summary>Do I need a MIDI keyboard?</summary><p>No, but it is much better with one. You can start on your computer keyboard and learn notes, chords and simple songs. For scales, both hands and real technique you want a piano-style keyboard with a USB or MIDI connection.</p></details><details><summary>Will it work with my acoustic piano?</summary><p>Only if it has a MIDI output, as silent and hybrid pianos do. Emberkeys reads MIDI and does not listen through a microphone.</p></details><details><summary>Can a complete beginner start here?</summary><p>Yes. The first lesson is finding C. You do not need to read music, and no lesson assumes something you have not been shown.</p></details><details><summary>Which computers does it run on?</summary><p>Windows 10 and 11. There is no Mac, phone or tablet version yet.</p></details><details><summary>What songs can I play?</summary><p>12 come with the app, from Hot Cross Buns to Für Elise and Bach's Prelude in C. You can search the Mutopia Project for free scores that are public domain or Creative Commons, and import any MIDI file you have the right to use. Chart hits are not included.</p></details><details><summary>Does it need the internet?</summary><p>Only to search for scores. Your progress, settings and songs stay on your computer.</p></details><details><summary>What happens if I stop paying for Yearly?</summary><p>You keep the free version, along with your progress and your songs.</p></details><details><summary>How do refunds work?</summary><p>Write to <a href="mailto:support@emberkeys.studio">support@emberkeys.studio</a> within 14 days, or use the link in your Paddle receipt. You do not have to give a reason.</p></details></div>
+</section>
+
+<section class="red last">
+  <h2>The keys are right there.</h2>
+  <p data-last>Download it, plug in, and play your first lesson tonight.</p>
+  <a class="btn big light" href="/download/?go" data-cta="download">Download free for Windows</a>
+  <div class="send"><h3>Not at your PC?</h3>
+<form class="lead" method="post"  data-lead="download-link">
+  <input type="hidden" name="list" value="download-link">
+  <label for="em-download-link">Email address</label>
+  <div class="lead-row"><input id="em-download-link" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><button class="btn">Email me the link</button></div>
+  <p class="fine" role="status">You get the download link, then five short practice emails. Unsubscribe any time.</p>
+</form></div>
+</section>
+<div class="stick" data-stick><a class="btn" href="/download/?go" data-cta="download">Download free for Windows</a><span>Free to start</span></div></main>
+<footer class="foot">
+  <div><a class="brand" href="/"><img src="/logo.svg" width="34" height="34" alt="">Emberkeys</a><p>Piano practice software for Windows. Made and sold by Kevin Ogden.</p></div>
+  <nav aria-label="Product"><b>Product</b><a href="/download/">Download</a><a href="/pricing/">Pricing</a><a href="/support/">Support</a></nav>
+  <nav aria-label="Learn"><b>Learn</b><a href="/piano-chords-by-mood/">Piano chords by mood</a><a href="/guides/connect-midi-keyboard-to-pc/">Connect a MIDI keyboard</a><a href="/guides/can-an-app-teach-you-piano/">Can an app teach you piano?</a><a href="/compare/synthesia-alternative/">Emberkeys and Synthesia</a></nav>
+  <nav aria-label="Legal"><b>Legal</b><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refunds/">Refunds</a></nav>
+  <p class="fine">Piano sound: Salamander Grand Piano by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, shortened for this site.</p>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
