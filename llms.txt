@@ -38,7 +38,7 @@ Windows 10 and 11, and Macs with macOS 13 Ventura or later, both Apple silicon a
 
 ### Does it need the internet?
 
-Only to search for scores. Your progress, settings and songs stay on your computer.
+Only to search for scores, and now and then to check a paid license. It keeps working if you are offline. Your progress, settings and songs stay on your computer.
 
 ### What happens if I stop paying for Yearly?
 
