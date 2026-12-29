@@ -1,8 +1,8 @@
 # Emberkeys
 
-> Piano learning app for Windows 10 and 11. Free to start; $39.99 a year or $79.99 once for everything.
+> Piano learning app for Windows 10 and 11, and macOS 13 or later. Free to start; $39.99 a year or $79.99 once for everything.
 
-Practice mode suggests chords in seven moods for any note played. Lessons mode has 48 lessons graded 1 to 10. Play mode shows falling notes for MIDI files, waits for the right key, and runs from 25% to 150% speed. It needs a MIDI keyboard or the computer keyboard, and does not listen through a microphone. There is no Mac, iOS or Android version.
+Practice mode suggests chords in seven moods for any note played. Lessons mode has 48 lessons graded 1 to 10. Play mode shows falling notes for MIDI files, waits for the right key, and runs from 25% to 150% speed. It needs a MIDI keyboard or the computer keyboard, and does not listen through a microphone. There is no iOS or Android version.
 
 ## Pages
 
@@ -10,7 +10,7 @@ Practice mode suggests chords in seven moods for any note played. Lessons mode h
 - [Download](https://emberkeys.studio/download/)
 - [Support](https://emberkeys.studio/support/)
 - [Piano chords by mood](https://emberkeys.studio/piano-chords-by-mood/): 22 chord types in 12 keys, sorted by feeling. Press one to hear it.
-- [How to connect a MIDI keyboard to a Windows PC](https://emberkeys.studio/guides/connect-midi-keyboard-to-pc/): Which cable to buy, how to test it, and what to try when nothing happens.
+- [How to connect a MIDI keyboard to a PC or Mac](https://emberkeys.studio/guides/connect-midi-keyboard-to-pc/): Which cable to buy, how to test it, and what to try when nothing happens.
 - [Can an app teach you piano?](https://emberkeys.studio/guides/can-an-app-teach-you-piano/): What it can check, what it can't, and when to see a teacher.
 - [Emberkeys or Synthesia?](https://emberkeys.studio/compare/synthesia-alternative/): A fair comparison, including when to choose the other one.
 
@@ -30,7 +30,7 @@ Yes. The first lesson is finding C. You do not need to read music, and no lesson
 
 ### Which computers does it run on?
 
-Windows 10 and 11. There is no Mac, phone or tablet version yet.
+Windows 10 and 11, and Macs with macOS 13 Ventura or later, both Apple silicon and Intel. One license key works on either. There is no phone or tablet version yet.
 
 ### What songs can I play?
 
